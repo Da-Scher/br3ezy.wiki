@@ -14,7 +14,7 @@ Adds a stream to the server.
 
 #### HTTP Request
 
-`POST /streams/add`
+`POST /stream/add`
 
 #### Request Body
 
@@ -46,7 +46,7 @@ Searches for streams based on a keyword in the title or description.
 
 #### HTTP Request
 
-`GET /streams/search`
+`GET /stream/search`
 
 #### Query Parameters
 
