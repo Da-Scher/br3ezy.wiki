@@ -52,7 +52,7 @@ Searches for streams based on a keyword in the title or description.
 
 - `keyword` (string): Required. The keyword to search for in the stream titles and descriptions.
 
-Example request URL: `/api/streams/search?keyword=sample`
+Example request URL: `/api/stream/search?keyword=sample`
 
 #### Response
 
