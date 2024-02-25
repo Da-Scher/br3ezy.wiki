@@ -81,6 +81,42 @@ Example request URL: `/api/stream/search?keyword=sample`
 }
 ```
 
+
+### Get Stream by ID
+
+Searches for streams based on a its ID.
+
+#### HTTP Request
+
+`GET /stream/get`
+
+#### URL Parameters
+
+- `streamId` (int): Required. ID of the stream.
+
+Example request URL: `/api/stream/get/1`
+
+#### Response
+
+- **Code**: 200 OK
+- **Content**:
+```json
+{
+    "succes": true,
+    "data": {
+        "stream": {
+            "id": 1,
+            "user_id": 1,
+            "title": "Sample Stream",
+            "description": "This is a sample stream description.",
+            "photo": "https://example.com/photo.jpg",
+            "start_time": "2024-02-20T17:21:44.000Z",
+            "is_active": true
+        }
+    }
+}
+```
+
 ### Register User
 
 Registers a user in the user management system.
