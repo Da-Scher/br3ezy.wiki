@@ -27,7 +27,7 @@ Adds a stream to the server.
 }
 ```
 
-#### Response
+#### Success Response
 
 - **Code**: 201 Created
 - **Content**:
@@ -37,6 +37,17 @@ Adds a stream to the server.
     "data": {
         "streamId": 1
     }
+}
+```
+
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
 }
 ```
 
@@ -54,7 +65,7 @@ Searches for streams based on a keyword in the title or description.
 
 Example request URL: `/api/stream/search?keyword=sample`
 
-#### Response
+#### Success Response
 
 - **Code**: 200 OK
 - **Content**:
@@ -81,6 +92,16 @@ Example request URL: `/api/stream/search?keyword=sample`
 }
 ```
 
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
+}
+```
 
 ### Get Stream by ID
 
@@ -96,7 +117,7 @@ Searches for streams based on a its ID.
 
 Example request URL: `/api/stream/get/1`
 
-#### Response
+#### Success Response
 
 - **Code**: 200 OK
 - **Content**:
@@ -114,6 +135,17 @@ Example request URL: `/api/stream/get/1`
             "is_active": true
         }
     }
+}
+```
+
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
 }
 ```
 
@@ -135,7 +167,7 @@ Registers a user in the user management system.
 }
 ```
 
-#### Response
+#### Success Response
 
 - **Code**: 201 Created
 - **Content**:
@@ -145,6 +177,17 @@ Registers a user in the user management system.
     "data": {
         "userId": 1
     }
+}
+```
+
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
 }
 ```
 
@@ -165,7 +208,7 @@ Login User to the user management system.
 }
 ```
 
-#### Response
+#### Success Response
 
 - **Code**: 200 OK
 - **Content**:
@@ -175,6 +218,17 @@ Login User to the user management system.
     "data": {
         "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9"
     }
+}
+```
+
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
 }
 ```
 
@@ -190,7 +244,7 @@ Retrieves the chat history for a specific stream.
 
 - `streamId` (int): Required. ID of the stream for which to fetch chat history.
 
-#### Response
+#### Success Response
 
 - **Code**: 200 OK
 - **Content**:
@@ -216,6 +270,17 @@ Retrieves the chat history for a specific stream.
 }
 ```
 
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
+}
+```
+
 ### Add Message
 
 Allows a user to send a message in a chat stream.
@@ -234,7 +299,7 @@ Allows a user to send a message in a chat stream.
 }
 ```
 
-#### Response
+#### Success Response
 
 - **Code**: 201 Created
 - **Content**:
@@ -244,5 +309,16 @@ Allows a user to send a message in a chat stream.
      "data": {
          "messageId": 1
      }
+}
+```
+
+#### Error Response
+
+- **Code**: 500 Internal Server Error
+- **Content**:
+```json
+{
+    "success": false,
+    "error": "Error: Message"
 }
 ```
