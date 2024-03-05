@@ -71,23 +71,26 @@ Example request URL: `/api/stream/search?keyword=sample`
 - **Content**:
 ```json
 {
-    {
-      "id": 1,
-      "user_id": 1,
-      "title": "Sample Stream",
-      "description": "This is a sample stream description.",
-      "photo": "https://example.com/photo.jpg",
-      "start_time": "2024-02-20T17:21:44.000Z",
-      "is_active": true
-    },
-    {
-      "id": 2,
-      "user_id": 2,
-      "title": "Another Sample Stream",
-      "description": "This is another sample stream description.",
-      "photo": "https://example.com/another_photo.jpg",
-      "start_time": "2024-02-21T17:21:44.000Z",
-      "is_active": true
+    "success": true,
+    "data": {
+        {
+          "id": 1,
+          "user_id": 1,
+          "title": "Sample Stream",
+          "description": "This is a sample stream description.",
+          "photo": "https://example.com/photo.jpg",
+          "start_time": "2024-02-20T17:21:44.000Z",
+          "is_active": true
+        },
+        {
+          "id": 2,
+          "user_id": 2,
+          "title": "Another Sample Stream",
+          "description": "This is another sample stream description.",
+          "photo": "https://example.com/another_photo.jpg",
+          "start_time": "2024-02-21T17:21:44.000Z",
+          "is_active": true
+        }
     }
 }
 ```
