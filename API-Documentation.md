@@ -286,42 +286,18 @@ Retrieves the chat history for a specific stream.
 
 ### Add Message
 
-Allows a user to send a message in a chat stream.
+Allows a user to send a message in a chat stream via WebSocket using Socket.IO.
 
-#### HTTP Request
+#### WebSocket Event to Emit
 
-`POST /chat/messages/add`
+- Event Name: `newMessage`
 
-#### Request Body
+#### Emit Payload
 
 ```json
 {
     "userId": "1",
     "streamId": "1",
     "message": "Hello, this is a test message!"
-}
-```
-
-#### Success Response
-
-- **Code**: 201 Created
-- **Content**:
-```json
-{
-    "success": true,
-     "data": {
-         "messageId": 1
-     }
-}
-```
-
-#### Error Response
-
-- **Code**: 500 Internal Server Error
-- **Content**:
-```json
-{
-    "success": false,
-    "error": "Error: Message"
 }
 ```
