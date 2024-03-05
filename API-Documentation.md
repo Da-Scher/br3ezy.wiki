@@ -290,14 +290,14 @@ Allows a user to send a message in a chat stream via WebSocket using Socket.IO.
 
 #### WebSocket Event to Emit
 
-- Event Name: `newMessage`
+##### Event Name: `newMessage`
 
-#### Emit Payload
+##### Emit Payload:
 
 ```json
 {
-    "userId": "1",
-    "streamId": "1",
+    "userId": 1,
+    "streamId": 1,
     "message": "Hello, this is a test message!"
 }
 ```
