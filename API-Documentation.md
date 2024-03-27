@@ -301,3 +301,23 @@ Allows a user to send a message in a chat stream via WebSocket using Socket.IO.
     "message": "Hello, this is a test message!"
 }
 ```
+### Recieve information from federation member
+
+Receive data from the members of the federation involving the live stream status.
+
+#### HTTP Request
+
+`POST /api/fed/fedeIn`
+
+#### Body of HTTP Request
+
+```json
+{
+    "fedID": Int fedID
+}
+```
+#### Success response
+**code**: 200
+
+#### Error response
+**code**: 500
